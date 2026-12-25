@@ -26,6 +26,5 @@ I make it to people can easily manage their expenses and earning.
 ## Running It Locally
 
 1. Clone the repo:
-2. bash
-   git clone [https://github.com/RajanSudan20/Money-Management-system.git](https://github.com/RajanSudan20/Money-Management-system.git)
+2. bash git clone- https://github.com/RajanSudan20/Money-Management-system.git
   
